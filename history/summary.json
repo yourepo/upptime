@@ -4,35 +4,39 @@
     "url": "https://www.yourepo.com/",
     "icon": "https://www.yourepo.com/favicon.ico",
     "slug": "you-repo-website",
-    "status": "up",
+    "status": "down",
     "uptime": "99.96%",
-    "uptimeDay": "100.00%",
+    "uptimeDay": "99.98%",
     "uptimeWeek": "100.00%",
     "uptimeMonth": "100.00%",
     "uptimeYear": "100.00%",
-    "time": 622,
-    "timeDay": 738,
-    "timeWeek": 461,
-    "timeMonth": 487,
-    "timeYear": 641,
-    "dailyMinutesDown": {}
+    "time": 621,
+    "timeDay": 545,
+    "timeWeek": 437,
+    "timeMonth": 482,
+    "timeYear": 640,
+    "dailyMinutesDown": {
+      "2026-12-19": 0
+    }
   },
   {
     "name": "YouRepo API",
     "url": "https://api.yourepo.com/1.0/application/usage.json?secret_key=$API_SECRET_KEY",
     "icon": "https://www.yourepo.com/favicon.ico",
     "slug": "you-repo-api",
-    "status": "up",
+    "status": "down",
     "uptime": "99.97%",
-    "uptimeDay": "100.00%",
+    "uptimeDay": "99.99%",
     "uptimeWeek": "100.00%",
     "uptimeMonth": "100.00%",
     "uptimeYear": "100.00%",
-    "time": 648,
-    "timeDay": 816,
-    "timeWeek": 762,
-    "timeMonth": 643,
-    "timeYear": 648,
-    "dailyMinutesDown": {}
+    "time": 647,
+    "timeDay": 579,
+    "timeWeek": 735,
+    "timeMonth": 633,
+    "timeYear": 647,
+    "dailyMinutesDown": {
+      "2026-12-19": 0
+    }
   }
 ]
