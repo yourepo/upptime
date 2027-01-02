@@ -1,7 +1,7 @@
 url: https://api.yourepo.com/1.0/application/usage.json?secret_key=$API_SECRET_KEY
 status: up
 code: 200
-responseTime: 433
-lastUpdated: 2027-01-01T03:26:07.279Z
+responseTime: 529
+lastUpdated: 2027-01-02T03:00:14.029Z
 startTime: 2023-06-18T07:31:59.000Z
 generator: Upptime <https://github.com/upptime/upptime>
